@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ascii-art (1).gif" width="100%" />
+  <img src="./ascii-art (3).gif" width="100%" />
 </p>
 
 <p align="center">
