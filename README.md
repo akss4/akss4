@@ -2,14 +2,8 @@
   <img src="./ascii-art (1).gif" width="100%" />
 </p>
 
-<p
-
-align="center">
-
-<samp>// anyone can wear the mask_</
-
-samp>
-
+<p align="center">
+<samp>// anyone can wear the mask_</samp>
 </p>
 
 <p align="center">
